@@ -1,5 +1,5 @@
 {
-  "root": "video_conference",
+  
   "rewrites": [
     { "source": "/(.*)", "destination": "/index.html" }
   ]
